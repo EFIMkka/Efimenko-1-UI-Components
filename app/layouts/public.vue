@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useAuth } from '~/composables/useAuth'
 import WorkFlowLogo from '~/components/common/WorkFlowLogo.vue'
 
 /** Публичный layout (главная и страница входа) — тёмная тема по макету Figma */

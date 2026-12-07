@@ -3,6 +3,7 @@ import AppButton from '~/components/ui/AppButton.vue'
 import AppInput from '~/components/ui/AppInput.vue'
 import AppSelect from '~/components/ui/AppSelect.vue'
 import UserAvatar from '~/components/common/UserAvatar.vue'
+import { useAuth } from '~/composables/useAuth'
 import { DEMO_USER } from '~/utils/mock-data'
 
 /**

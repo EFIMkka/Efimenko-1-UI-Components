@@ -2,6 +2,7 @@
 import { AlertCircle, Info } from 'lucide-vue-next'
 import AppButton from '~/components/ui/AppButton.vue'
 import AppInput from '~/components/ui/AppInput.vue'
+import { useAuth } from '~/composables/useAuth'
 import { DEMO_PASSWORD, DEMO_USER } from '~/utils/mock-data'
 
 /** Страница входа — по макету Figma 1.02 «Вход»: центрированная карточка 440px */

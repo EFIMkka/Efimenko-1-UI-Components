@@ -2,6 +2,7 @@
 import AppButton from '~/components/ui/AppButton.vue'
 import StatCard from '~/components/dashboard/StatCard.vue'
 import RequestsList from '~/components/requests/RequestsList.vue'
+import { useRequests } from '~/composables/useRequests'
 
 /**
  * Обзор — по макету Figma 1.03 «Dashboard»: заголовок «Обзор», четыре

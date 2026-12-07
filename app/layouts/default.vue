@@ -3,6 +3,7 @@ import { Bell, LogIn, LogOut, Menu, X } from 'lucide-vue-next'
 import NavMenu from '~/components/nav/NavMenu.vue'
 import UserAvatar from '~/components/common/UserAvatar.vue'
 import WorkFlowLogo from '~/components/common/WorkFlowLogo.vue'
+import { useAuth } from '~/composables/useAuth'
 
 /**
  * Общий layout приложения — по макету Figma:

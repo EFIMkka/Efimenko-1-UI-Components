@@ -4,7 +4,7 @@ import AppButton from '~/components/ui/AppButton.vue'
 import StatCard from '~/components/dashboard/StatCard.vue'
 import RequestsList from '~/components/requests/RequestsList.vue'
 import RequestsFilters from '~/components/requests/RequestsFilters.vue'
-import type { RequestQuery } from '~/composables/useRequests'
+import { useRequests, type RequestQuery } from '~/composables/useRequests'
 
 /**
  * Заявки — по макету Figma 1.04 «Все заявки»: заголовок «Рабочий день под контролем»,
