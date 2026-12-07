@@ -3,26 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "scripts": {
-    "dev": "node scripts/serve.mjs",
-    "build": "node node_modules/nuxt/bin/nuxt.mjs build",
-    "preview": "node node_modules/nuxt/bin/nuxt.mjs preview",
-    "postinstall": "node node_modules/nuxt/bin/nuxt.mjs prepare",
-    "db:push": "node scripts/db-setup.mjs",
-    "dev:hot": "node node_modules/nuxt/bin/nuxt.mjs dev --port 3000 2>&1 | tee dev.log",
-    "db:start": "node scripts/db.mjs start",
-    "db:stop": "node scripts/db.mjs stop",
-    "db:setup": "node scripts/db-setup.mjs",
-    "db:reset": "node scripts/db-reset.mjs && node scripts/db-setup.mjs",
-    "db:status": "node scripts/db.mjs status",
-    "start": "node .output/server/index.mjs",
-    "typecheck": "nuxt typecheck",
-    "lint": "eslint .",
-    "test": "vitest run && playwright test",
-    "test:unit": "vitest run tests/unit",
-    "test:integration": "vitest run tests/integration",
-    "test:e2e": "playwright test"
-  },
+
   "dependencies": {
     "@pinia/nuxt": "^1.0.3",
     "lucide-vue-next": "^0.469.0",
@@ -33,6 +14,7 @@
     "vue-router": "^4.5.0",
     "zod": "^3.25.76"
   },
+  
   "devDependencies": {
     "@embedded-postgres/linux-x64": "^19.0.0-beta.20",
     "@eslint/js": "^10.0.1",
